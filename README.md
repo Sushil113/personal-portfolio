@@ -122,16 +122,16 @@ The workflow (`.github/workflows/deploy.yml`) does the following on each push to
 
 ### Setting Up Deployment (First Time)
 
-1. **Configure the Vite base path** -- `vite.config.js` already sets the base to `/personal-portfolio/` to match the GitHub repo name:
+1. **Configure the Vite base path** -- `vite.config.js` sets the base to `/` for the custom domain (`sushilramtel.com.np`):
 
    ```js
    export default defineConfig({
-     base: '/personal-portfolio/',
+     base: '/',
      // ...
    })
    ```
 
-   If your repo name differs, update `base` to `/<your-repo-name>/`.
+   If deploying to a `github.io/<repo-name>` subpath instead of a custom domain, set `base` to `/<your-repo-name>/`.
 
 2. **Enable GitHub Pages in the repository settings**:
    - Go to **Settings** > **Pages**
@@ -142,7 +142,7 @@ The workflow (`.github/workflows/deploy.yml`) does the following on each push to
 4. **Access the live site** at:
 
    ```
-   https://<your-github-username>.github.io/personal-portfolio/
+   https://sushilramtel.com.np
    ```
 
 ### Redeploying
@@ -194,7 +194,7 @@ Section components (`Experience`, `Skills`, `Education`) are **lazy-loaded** via
 **Sushil Ramtel**
 - Email: [sushilramtel113@gmail.com](mailto:sushilramtel113@gmail.com)
 - GitHub: [github.com/Sushil113](https://github.com/Sushil113)
-- Portfolio: [sushil113.github.io/personal-portfolio](https://sushil113.github.io/personal-portfolio/)
+- Portfolio: [sushilramtel.com.np](https://sushilramtel.com.np)
 
 ---
 
